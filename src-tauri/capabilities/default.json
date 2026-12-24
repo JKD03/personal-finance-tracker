@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "finance_tracker main window: core APIs only. All file and database access goes through finance_tracker's own commands.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

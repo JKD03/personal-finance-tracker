@@ -1,0 +1,23 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+.claude/
+.playwright-mcp/
+
+# Never commit personal data or built programs
+*.db
+*.db-journal
+*.sqlite
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.pdf
+*.exe
+*.msi
+profile.json
+settings.json
+backups/
+exports/
+.env*
